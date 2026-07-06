@@ -1,0 +1,19 @@
+modLoader="javafml"
+loaderVersion=">=52.0"
+license="MIT"
+[[mods]]
+modId="minecraftaifriends"
+version="1.0.0"
+displayName="Minecraft AI Friends"
+description='''
+MalO est une entité IA amie qui parle, se souvient, et peut accomplir des tâches sur le serveur.
+'''
+authors="NicoBuild"
+credits="Développé pour un serveur privé"
+logoFile="assets/minecraftaifriends/logo.png"
+[[dependencies.minecraftaifriends]]
+modId="forge"
+mandatory=true
+versionRange="[52.1.0,52.2.0)"
+ordering="NONE"
+side="BOTH"

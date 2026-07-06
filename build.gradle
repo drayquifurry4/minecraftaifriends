@@ -1,0 +1,57 @@
+plugins {
+    id 'net.minecraftforge.gradle' version '5.1.67'
+    id 'java'
+    id 'eclipse'
+    id 'maven-publish'
+}
+
+group = 'com.nicobuild'
+version = '1.0.0'
+archivesBaseName = 'minecraftaifriends'
+
+java {
+    toolchain {
+        languageVersion.set(JavaLanguageVersion.of(17))
+    }
+}
+
+minecraft {
+    version = '1.20.1-47.4.20'
+    mappings channel: 'official', version: '1.20.1'
+    runs {
+        client {
+            workingDirectory project.file('run/client')
+        }
+        server {
+            workingDirectory project.file('run/server')
+        }
+    }
+}
+
+repositories {
+    mavenCentral()
+    maven {
+        name = 'forge'
+        url = 'https://maven.minecraftforge.net'
+    }
+}
+
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.20.1-47.4.20'
+}
+
+sourceSets {
+    main {
+        java {
+            srcDirs = ['src/main/java']
+        }
+        resources {
+            srcDirs = ['src/main/resources']
+        }
+    }
+}
+
+jar {
+    archiveBaseName.set('minecraftaifriends')
+    archiveVersion.set('1.0.0')
+}
